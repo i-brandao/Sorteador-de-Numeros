@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sorteador de Números</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><h1>Sorteador de números</h1><p>Defina o intervalo e faça seu sorteio.</p></header>
+<main>
+<section class="card">
+<h2>01. Configure seu sorteio</h2>
+<p class="ajuda">Escolha a quantidade e o intervalo dos números.</p>
+<form id="formSorteio">
+<label for="quantidade">Quantidade de números</label>
+<input type="number" id="quantidade" min="1" max="100" value="1" required>
+<small>Você pode sortear de 1 a 100 números.</small>
+<div class="intervalo">
+<div><label for="minimo">Número mínimo</label><input type="number" id="minimo" value="1" required></div>
+<div><label for="maximo">Número máximo</label><input type="number" id="maximo" value="100" required></div>
+</div>
+<label class="check"><input type="checkbox" id="semRepetir" checked> Não repetir números</label>
+<button type="submit">Sortear números</button>
+<p id="mensagem" class="erro" role="alert"></p>
+</form>
+</section>
+<section class="card">
+<h2>02. Resultado</h2>
+<p class="ajuda" id="descricao">Os números sorteados aparecerão aqui.</p>
+<div id="resultado" class="resultado"><div class="vazio"><span>—</span><p>Aguardando o sorteio...</p><small>Configure as opções e clique no botão.</small></div></div>
+<div class="acoes"><button id="copiar" class="secundario" disabled>Copiar resultado</button><button id="limpar" class="texto">Limpar</button></div>
+<p id="msgCopia" class="sucesso" aria-live="polite"></p>
+</section>
+</main>
+<footer>Projeto de Italo Brandão</footer>
+<script src="script.js"></script>
+</body></html>
